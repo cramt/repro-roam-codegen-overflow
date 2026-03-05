@@ -1,0 +1,9 @@
+[package]
+name = "repro-roam-codegen-overflow"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+facet = "0.44"
+roam = "7.0.0"
+roam-codegen = "7.0.0"
